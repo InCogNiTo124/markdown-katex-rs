@@ -8,5 +8,5 @@ name = "_rust"
 crate-type = ["cdylib"]
 
 [dependencies]
-katex-rs = "0.3.0"
+katex-rs = "0.4.0"
 pyo3 = { version = "0.30.1", features = ["extension-module"] }
